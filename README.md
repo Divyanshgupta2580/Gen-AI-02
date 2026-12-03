@@ -1,1 +1,1 @@
-# Gen-AI-Project-5---PDF-Reader
+# Gen-AI-Project-6---First-few-steps-of-RAG
